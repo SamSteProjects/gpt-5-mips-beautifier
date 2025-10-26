@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "new_function_name": {
+      "type": "string"
+    },
+    "summary_comment": {
+      "type": "string"
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "old_name": {
+            "type": "string"
+          },
+          "new_name": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "old_name",
+          "new_name"
+        ]
+      },
+      "default": []
+    }
+  },
+  "required": [
+    "new_function_name",
+    "summary_comment"
+  ],
+  "additionalProperties": false
+}
